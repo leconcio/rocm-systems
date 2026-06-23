@@ -277,6 +277,8 @@ global:
 	hsa_amd_signal_get_event_id;
 	hsa_amd_vmem_export_fabric_handle;
 	hsa_amd_vmem_import_fabric_handle;
+	rocr_hotswap_patch_elf;
+	rocr_salmon_patch_elf;
 local:
     *;
 };
